@@ -1,4 +1,4 @@
-# Wi‑Fi Device Onboarding – Appium Skeleton (Public‑safe)
+# Wi‑Fi Device Onboarding – Appium Skeleton 
 
 Automation skeleton to emulate onboarding flow via a **mobile app** (placeholder screens). Use it to discuss Appium setup, locators, flows, and reporting—without any proprietary app code.
 
