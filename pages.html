@@ -1,0 +1,12 @@
+<!doctype html><html><body>
+<h3>Onboarding Demo</h3>
+<div id='screen'>Welcome</div>
+<button id='start'>Start</button>
+<script>
+document.getElementById('start').onclick = () => {
+  document.getElementById('screen').innerText = 'Pairing Router...';
+  setTimeout(()=>{ document.getElementById('screen').innerText = 'Connecting to Wi‑Fi...'; }, 500);
+  setTimeout(()=>{ document.getElementById('screen').innerText = 'Success!'; }, 1000);
+}
+</script>
+</body></html>
